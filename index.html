@@ -75,7 +75,7 @@
 <body>
   <header>
     <h1>KreatorSzkicowOfertAllegro</h1>
-    <p class="meta"><strong>Aktualna wersja produkcyjna:</strong> 5.4.2 &nbsp;|&nbsp; <strong>Ostatnia aktualizacja:</strong> 2026-12-21</p>
+    <p class="meta"><strong>Aktualna wersja produkcyjna:</strong> 5.4.3 &nbsp;|&nbsp; <strong>Ostatnia aktualizacja:</strong> 2026-12-22</p>
   </header>
 
   <section class="box">
@@ -84,14 +84,14 @@
       Zgodnie z wymogami Regulaminu Allegro REST API (art. 3.4c) wszystkie żądania HTTP wysyłane przez aplikację
       do API oraz endpointów OAuth Allegro zawierają spójny nagłówek <code>User-Agent</code> w formacie:
     </p>
-    <p><code>KreatorSzkicowOfertAllegro/5.4.2 (+https://bartoszstoleckiszop.github.io/kreator-szkicow-ofert-allegro-info/)</code></p>
+    <p><code>KreatorSzkicowOfertAllegro/5.4.3 (+https://bartoszstoleckiszop.github.io/kreator-szkicow-ofert-allegro-info/)</code></p>
   </section>
 
   <section class="box">
     <h2>Cel działania aplikacji</h2>
     <p>
       <code>KreatorSzkicowOfertAllegro</code> jest prywatnym, lokalnie uruchamianym narzędziem desktopowym
-      wspierającym codzienną obsługę i zarządzanie własnym kontem sprzedawcy Allegro (<strong>SzopHop</strong>).
+      wspierającym codzienną obsługę i zarządzanie własnym kontem sprzedawcy wyłącznie w serwisie Allegro (<strong>SzopHop</strong>).
     </p>
   </section>
 
@@ -100,17 +100,20 @@
     <ul>
       <li>Wyszukiwanie produktów w katalogu Allegro (m.in. po numerze EAN i parametrach) oraz przygotowywanie szkiców ofert (z opcjonalnym wsparciem modelu AI) do ręcznej weryfikacji przed publikacją.</li>
       <li>Pobieranie cenników dostaw, polityk zwrotów, reklamacji i gwarancji oraz kalkulacja szacowanych opłat i prowizji (<code>fee-preview</code>).</li>
-      <li>Aktualizacja cen oraz treści istniejących ofert na własnym koncie sprzedawcy.</li>
-      <li>Lokalna archiwizacja (kopia zapasowa) własnych ofert oraz zdjęć ofertowych (moduł <em>Baza Allegro</em>).</li>
-      <li>Odczyt własnych ofert i parametrów w celu przygotowania synchronizacji oraz migracji katalogu do zewnętrznego kanału sprzedaży (Empik).</li>
+      <li>Aktualizacja cen oraz treści istniejących ofert na własnym koncie sprzedawcy Allegro.</li>
+      <li>Prywatna, lokalna archiwizacja offline (kopia zapasowa) własnych ofert i zdjęć ofertowych wyłącznie na potrzeby zabezpieczenia danych własnego konta Allegro (moduł <em>Baza Allegro</em>).</li>
     </ul>
   </section>
 
   <section class="box">
-    <h2>Zakres użycia</h2>
+    <h2>Zakres użycia i zgodność z art. 4.1c Regulaminu REST API</h2>
     <p>
       Aplikacja jest narzędziem wewnętrznym wykorzystywanym wyłącznie na jednym własnym koncie sprzedawcy (SzopHop).
       Nie jest publiczną usługą SaaS ani oprogramowaniem udostępnianym osobom trzecim.
+    </p>
+    <p>
+      Dane pobierane z Allegro REST API są wykorzystywane wyłącznie do obsługi oraz prywatnej archiwizacji własnego konta sprzedawcy w serwisie Allegro
+      i nie są przekazywane ani prezentowane w serwisach konkurencyjnych (zgodnie z art. 4.1c Regulaminu REST API).
     </p>
   </section>
 
@@ -133,7 +136,7 @@
   </section>
 
   <footer>
-    Strona informacyjna aplikacji KreatorSzkicowOfertAllegro (SzopHop) — aktualizacja: 2026-12-21.
+    Strona informacyjna aplikacji KreatorSzkicowOfertAllegro (SzopHop) — aktualizacja: 2026-12-22.
   </footer>
 </body>
 </html>
